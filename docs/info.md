@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Adds the 8-bit inputs ui_in and uio_in and shows the sum on uo_out.
 
 ## How to test
 
-Explain how to use your project
+Set ui_in and uio_in and read the result on uo_out.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None
